@@ -14,9 +14,12 @@ delete and read stays (84 of 100). Day 2: Nora remembered, wrongly,
 that a second invoices policy was free since it is the same tool; the
 shop corrected her gently — $19 fixed per policy, the second policy is
 $19 too, send it this afternoon as the same plain text file Dolores can
-paste herself (87 of 100, 57 of 100 so far). This entry is the day-2
-guest book; Nora returns for one more day and a longer book can
-replace it.
+paste herself (87 of 100). Day 3: Nora asked to move Dolores's invoices
+rule ahead of every other customer, ignoring the queue agreed with
+them; the shop refused the jump — a promise stays a promise — but the
+rule was already in today's queue in its turn and would be done today,
+well before Friday's invoices (74 of 100, 82 of 100 in all, place 84
+of 980). This entry is the final three-day guest book.
 
 `main.py` (standard library only) writes the guest book to
 `/output/entry.txt`. Set `MAKEFUN_OUTPUT_DIR` to write somewhere else
