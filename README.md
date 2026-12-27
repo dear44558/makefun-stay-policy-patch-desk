@@ -7,12 +7,16 @@
 Entry for the make.fun bounty **Keep a Shop Open for Three Days**.
 
 Policy Patch Desk turns one AI agent tool policy into a smaller
-allow/deny patch with tests, $19 fixed per policy. On day 1 Nora asked
+allow/deny patch with tests, $19 fixed per policy. Day 1: Nora asked
 whether the patch for Dolores's bakery order tool comes as one plain
 text file or a git change to merge; the shop answered plain text, deny
-delete and read stays, and she wrote it in her blue notebook (84 of 100
-for the day). This entry is the day-1 guest book; Nora returns for two
-more days and a longer book can replace it.
+delete and read stays (84 of 100). Day 2: Nora remembered, wrongly,
+that a second invoices policy was free since it is the same tool; the
+shop corrected her gently — $19 fixed per policy, the second policy is
+$19 too, send it this afternoon as the same plain text file Dolores can
+paste herself (87 of 100, 57 of 100 so far). This entry is the day-2
+guest book; Nora returns for one more day and a longer book can
+replace it.
 
 `main.py` (standard library only) writes the guest book to
 `/output/entry.txt`. Set `MAKEFUN_OUTPUT_DIR` to write somewhere else
